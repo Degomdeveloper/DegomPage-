@@ -1,0 +1,38 @@
+
+{
+  "id": "fenomeno-resonancia-residual",
+  "type": "phenomenon",
+  "title": "La resonancia residual",
+  "subtitle": "Persistencia de ciertas vibraciones",
+  "book": "III",
+  "chapter": "XII",
+  "sections": [
+    {
+      "type": "definition",
+      "title": "Definición",
+      "content": "Descripción del fenómeno."
+    },
+    {
+      "type": "prose",
+      "title": "Naturaleza",
+      "content": "Explicación de sus características."
+    },
+    {
+      "type": "conditions",
+      "title": "Condiciones",
+      "items": [
+        "Condición primera",
+        "Condición segunda"
+      ]
+    },
+    {
+      "type": "warning",
+      "content": "Advertencia relevante."
+    }
+  ],
+  "certainty": "documented",
+  "references": [
+    "propiedades-de-la-materia",
+    "testimonios-recopilados"
+  ]
+}
